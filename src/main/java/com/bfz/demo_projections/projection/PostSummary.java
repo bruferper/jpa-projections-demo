@@ -8,5 +8,6 @@ public interface PostSummary {
     String getTitle();
     AuthorSummary getAuthor();
     List<TagSummary> getTags();
+    List<CategorySummary> getCategories();
 
 }

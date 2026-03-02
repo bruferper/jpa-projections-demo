@@ -1,8 +1,8 @@
 INSERT INTO tags (id, name) VALUES
-(1, 'Technology'),
-(2, 'Automotive'),
-(3, 'Yerba Mate'),
-(4, 'General content');
+(1, 'TECH'),
+(2, 'AUTOMOTIVE'),
+(3, 'YERBAMATE'),
+(4, 'HOBBIE');
 
 INSERT INTO authors (id, name, email) VALUES
 (1, 'Uncle Bob', 'elunclebob@test.com'),
@@ -18,3 +18,12 @@ INSERT INTO posts_tags (post_id, tags_id) VALUES
 (2, 2),
 (3, 3),
 (3, 4);
+
+INSERT INTO categories (id, name) VALUES
+(1, 'General Content'),
+(2, 'Home & Garden');
+
+INSERT INTO posts_categories (post_id, category_id, assigned_date) VALUES
+(1, 1, now()),
+(1, 2, now()),
+(2, 1, now());

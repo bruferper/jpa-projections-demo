@@ -13,13 +13,13 @@ spring:
   jpa:
     database-platform: org.hibernate.dialect.H2Dialect
     hibernate:
-      ddl-auto: create-drop
+      ddl-auto: none
     show-sql: true
     properties:
       hibernate:
         format_sql: true
         default_batch_fetch_size: 25
-    defer-datasource-initialization: true
+    defer-datasource-initialization: false
 
   # Enable H2 Database Console
   h2:
